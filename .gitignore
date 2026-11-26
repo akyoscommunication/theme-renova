@@ -17,3 +17,5 @@ bun.lock
 .env.*
 composer.phar
 wp-cli.phar
+
+auth.json
